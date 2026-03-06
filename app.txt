@@ -1,1 +1,1 @@
-This file is made for Git Testing. 
+This file is made for Git Testing. This is the Training of Git. 
